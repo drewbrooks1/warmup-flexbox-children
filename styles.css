@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(255, 239, 187);
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-content {
+    display: flex;
+}
+
+.sidebar {
+    background-color: #f63a2c;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 200px;
+}
+
+.main-content {
+    background-color: #0e8b21;
+    flex-grow: 1;
+}
+
